@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Emna</h1>
 
 <p align="center">
-  <b>Computer Engineering Student · Agentic AI · RAG · MLOps</b><br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C6CFF&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Agentic+AI+%26+RAG;Machine+Learning+%26+MLOps;DevOps+%26+Cloud;Looking+for+a+PFE+internship" alt="Typing animation"><br>
   I build LLM agents and RAG assistants, and the ML/DevOps plumbing that gets them into production.
 </p>
 

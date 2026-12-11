@@ -1,4 +1,3 @@
-Emna Thouabtia banner
 
 Hi, I'm Emna Thouabtia
 
